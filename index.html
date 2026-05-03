@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mokhirakhon Kosimova — Стоматолог</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+        body {
+            background-color: #fdf8f4;
+            color: #5c3d2e;
+        }
+        nav {
+            background-color: #fdf0e8;
+            border-bottom: 1px solid #e8d8cc;
+            padding: 16px 32px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        nav .logo {
+            font-size: 18px;
+            font-weight: bold;
+            color: #7a5c4f;
+        }
+        nav .links a {
+            margin-left: 20px;
+            text-decoration: none;
+            color: #9b7b6f;
+            font-size: 14px;
+        }
+        nav .links a:hover {
+            color: #c4856a;
+        }
+        .hero {
+            position: relative;
+            height: 480px;
+            overflow: hidden;
+        }
+        .hero img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        .hero-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(92, 61, 46, 0.55);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 32px;
+        }
+        .hero-overlay h1 {
+            font-size: 36px;
+            color: white;
+            margin-bottom: 16px;
+            line-height: 1.4;
+        }
+        .hero-overlay p {
+            font-size: 17px;
+            color: #f5e0d5;
+            margin-bottom: 28px;
+        }
+        .hero-overlay button {
+            background-color: #c4856a;
+            color: white;
+            border: none;
+            padding: 14px 32px;
+            border-radius: 24px;
+            font-size: 15px;
+            cursor: pointer;
+        }
+        .clinic-photo {
+            width: 100%;
+            height: 300px;
+            overflow: hidden;
+        }
+        .clinic-photo img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        .clinic-label {
+            text-align: center;
+            padding: 12px;
+            background-color: #fdf0e8;
+            font-size: 13px;
+            color: #9b7b6f;
+        }
+        .services {
+            padding: 48px 32px;
+            text-align: center;
+        }
+        .services h2 {
+            font-size: 24px;
+            margin-bottom: 32px;
+            color: #5c3d2e;
+        }
+        .cards {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+        }
+        .card {
+            background: white;
+            border: 1px solid #e8d8cc;
+            border-radius: 12px;
+            padding: 24px;
+            width: 200px;
+        }
+        .card h3 {
+            font-size: 16px;
+            color: #6b4c3b;
+            margin-bottom: 8px;
+        }
+        .card p {
+            font-size: 13px;
+            color: #9b7b6f;
+        }
+        .about {
+            background-color: #f5ede8;
+            padding: 48px 32px;
+            display: flex;
+            gap: 32px;
+            align-items: center;
+            justify-content: center;
+        }
+        .about img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid #e8c4b0;
+        }
+        .about-text h2 {
+            font-size: 20px;
+            margin-bottom: 8px;
+            color: #5c3d2e;
+        }
+        .about-text p {
+            font-size: 14px;
+            color: #8b6559;
+            max-width: 400px;
+            line-height: 1.7;
+        }
+        .contact {
+            padding: 48px 32px;
+            text-align: center;
+        }
+        .contact h2 {
+            font-size: 24px;
+            margin-bottom: 16px;
+            color: #5c3d2e;
+        }
+        .contact p {
+            color: #8b6559;
+            font-size: 15px;
+            margin-top: 8px;
+        }
+        footer {
+            background-color: #5c3d2e;
+            color: #c9a898;
+            text-align: center;
+            padding: 20px;
+            font-size: 13px;
+        }
+    </style>
+
+</head>
+<body>
+    <nav>
+        <div class="logo">Mokhirakhon Kosimova</div>
+        <div class="links">
+            <a href="#about">Обо мне</a>
+            <a href="#services">Услуги</a>
+            <a href="#contact">Контакты</a>
+        </div>
+    </nav>
+    <div class="hero">
+        <img src="room.JPG" alt="Стоматологический кабинет">
+        <div class="hero-overlay">
+            <h1>Здоровая улыбка — это моя забота</h1>
+            <p>Mokhirakhon Kosimova — стоматолог с душой.<br>
+            Приём в тёплой и комфортной обстановке.</p>
+            <button>Записаться на приём</button>
+        </div>
+    </div>
+    <div class="clinic-photo">
+        <img src="evidence.PNG" alt="Клиника">
+    </div>
+    <div class="clinic-label">Современная стоматологическая клиника</div>
+
+    <div class="services" id="services">
+        <h2>Услуги</h2>
+        <div class="cards">
+            <div class="card">
+                <h3>✨ Отбеливание</h3>
+                <p>Профессиональное осветление эмали</p>
+            </div>
+            <div class="card">
+                <h3>🔍 Диагностика</h3>
+                <p>Полный осмотр и рентген</p>
+            </div>
+            <div class="card">
+                <h3>🩹 Лечение</h3>
+                <p>Пломбирование и терапия</p>
+            </div>
+        </div>
+    </div>
+    <div class="about" id="about">
+        <img src="doctor.JPG" alt="Mokhirakhon Kosimova">
+        <div class="about-text">
+            <h2>Mokhirakhon Kosimova</h2>
+            <p>Студентка стоматологического факультета.
+            Молодой специалист с современным подходом к лечению.
+            Каждый пациент для меня — это доверие.</p>
+        </div>
+    </div>
+
+    <div class="contact" id="contact">
+        <h2>Контакты</h2>
+        <p>📞 +998 95 085-75-65</p>
+        <p>📍 Ташкент, Узбекистан Чиланзарский район, 20 квартал, 17 дом, квартира 34</p>
+    </div>
+
+    <footer>
+        <p>© 2025 Mokhirakhon Kosimova — Все права защищены</p>
+    </footer>
+
+</body>
+</html>
